@@ -1,0 +1,35 @@
+/* =========================================
+   Pessoas Page Styles
+   ========================================= */
+
+/* Mensagem de erro */
+.form-error-msg {
+  background: rgba(239, 68, 68, 0.1);
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Campo de nome (flex 1 para ocupar o espaço disponível) */
+.form-group-nome {
+  flex: 1;
+  margin: 0;
+}
+
+/* Campo de idade com largura fixa */
+.form-group-idade {
+  width: 120px;
+  margin: 0;
+}
+
+/* Botão pequeno de Excluir na tabela */
+.btn-table-action {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.8rem;
+}
+
+/* Linha vazia da tabela */
+.td-empty {
+  text-align: center;
+  color: var(--text-muted);
+}

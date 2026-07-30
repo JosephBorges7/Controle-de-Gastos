@@ -1,0 +1,44 @@
+/* =========================================
+   Layout Principal (App)
+   ========================================= */
+
+.app-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Header / Topbar */
+.app-header {
+  background: var(--surface);
+  padding: 1rem 2rem;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.app-header-logo {
+  margin: 0;
+}
+
+.app-header-nav {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  padding-bottom: 0.25rem;
+}
+
+/* Main Content Area */
+.app-main {
+  flex: 1;
+  padding: 2rem 1rem;
+  overflow-y: auto;
+}
+
+.app-content {
+  max-width: 1000px;
+  margin: 0 auto;
+}
