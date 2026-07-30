@@ -1,0 +1,24 @@
+# ==============================
+# Backend (.NET)
+# ==============================
+backend/ControleGastos.API/bin/
+backend/ControleGastos.API/obj/
+backend/ControleGastos.API/*.db
+backend/ControleGastos.API/*.db-shm
+backend/ControleGastos.API/*.db-wal
+*.user
+.vs/
+
+# ==============================
+# Frontend (Node / Vite)
+# ==============================
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/.env.production
+
+# ==============================
+# Sistema Operacional
+# ==============================
+.DS_Store
+Thumbs.db
