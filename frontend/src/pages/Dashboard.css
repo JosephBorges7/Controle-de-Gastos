@@ -1,0 +1,156 @@
+/* =========================================
+   Dashboard Page Styles
+   ========================================= */
+
+/* Estado de carregando / erro */
+.dashboard-loading {
+  padding: 2rem;
+  color: var(--text-muted);
+}
+
+.dashboard-error {
+  padding: 2rem;
+  color: var(--danger);
+}
+
+/* Cabeçalho da página */
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.page-title {
+  color: var(--text-main);
+  margin-bottom: 0.25rem;
+  font-size: 1.8rem;
+}
+
+.page-subtitle {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* Grid de cards de totais */
+.totals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+/* Card do Saldo (verde principal) */
+.card-saldo {
+  background: var(--primary);
+  color: white;
+  border: none;
+}
+
+.card-saldo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.card-saldo-title {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.card-saldo-icon {
+  opacity: 0.8;
+}
+
+.card-saldo-value {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.card-saldo-description {
+  margin-top: 1rem;
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+/* Card de Receitas / Despesas */
+.card-metric {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card-metric-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.card-metric-title {
+  color: var(--text-muted);
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.card-metric-icon-success {
+  background: rgba(16, 185, 129, 0.1);
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  color: var(--success);
+}
+
+.card-metric-icon-danger {
+  background: rgba(239, 68, 68, 0.1);
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  color: var(--danger);
+}
+
+.card-metric-value {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-top: 1rem;
+}
+
+/* Card da tabela de pessoas */
+.card-table {
+  padding: 2rem;
+}
+
+.card-table-title {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-main);
+}
+
+/* Células da tabela de saldos */
+.td-name {
+  font-weight: 500;
+}
+
+.td-success {
+  color: var(--success);
+}
+
+.td-danger {
+  color: var(--danger);
+}
+
+.td-saldo-positive {
+  color: var(--success);
+  font-weight: 600;
+}
+
+.td-saldo-negative {
+  color: var(--danger);
+  font-weight: 600;
+}
+
+.td-empty {
+  text-align: center;
+  color: var(--text-muted);
+  padding: 2rem;
+}
